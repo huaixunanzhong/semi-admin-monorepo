@@ -1,0 +1,4 @@
+#让pnpm知道子包位置
+packages:
+  - 'packages/*'
+  - 'apps/*'
